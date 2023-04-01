@@ -62,7 +62,7 @@ You can trigger the react button using the controller's trigger keys, which will
 - Locomotion:\
 To move around within the scene, you can use teleportation by holding the trigger on the ground, allowing you to teleport within the XR environment.
 
-![Failed to load image from URL](./app.png)
+![[Failed to load image from URL](https://github.com/phillip28749/CSD3120_Team10/blob/main/app.png)](./app.png)
 
 
 ## XRAuthor
