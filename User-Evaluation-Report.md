@@ -12,5 +12,20 @@ Design: Most users generally found the design of the product or service to be vi
 Performance: Most user find that they do not experience dizziness, fatigue or any discomfort from using the product. Most users also find that they felt really immersed and got into a flow state while using the product. One user commented "It felt like I was really in a classroom, and I was physically doing experiments with the molecules!" However, one user suggested that there were not enough variations of the different molecules and it gets repetitive after a while.
 
 ## Key Findings
+Usability: Overall, users found the product to be easy to use and navigate. However, some users had difficulty with certain features or tasks, and suggested improvements such as clearer labeling and instructions on how to navigate.
+
+Functionality: Users were generally satisfied with the functionality of the product, but there were some areas for improvement. For example, some users found certain features to be lacking or not fully developed, and suggested adding additional functionality to better meet their needs.
+
+Design: Users generally found the design of the product to be visually appealing and consistent. However, some users suggested improvements such as more customization options or different locomotion techniques.
+
+Performance: Users were generally very satisfied with the performance of the product in terms of immersiveness and overall a good experience after using it, but there were some areas for improvement. For example, some users find it boring after awhile as it gets repetitive after awhile.
+
 ## Recommendations and Next Steps
+
+Functionality: To improve functionality, we can consider prioritizing and implementing the most commonly requested features and addressing any bugs or errors reported by users. We can also consider conducting additional user research to identify additional functionality that would better meet the needs of your users.
+
+Design: To improve design, we can consider conducting a design review with a sample of users to gather feedback on the visual design, layout, and usability of the product. We can also consider incorporating more customization options to choose such as choosing their own locomotion type
+
 ## Conclusion
+
+Through our user study, we have gained valuable insights into the strengths and weaknesses of our product or service, as well as opportunities for improvement. Overall, users found the product or service to be generally easy to use and navigate, with a visually appealing design and good performance. However, there were also areas for improvement, including specific usability issues, bugs or errors, and suggestions for additional functionality, customization options, and better feedback and communication.
