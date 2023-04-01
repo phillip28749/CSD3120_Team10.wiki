@@ -2,8 +2,8 @@
 
 ## Member:
 > Ho Yi Guan - 2001595 <br>
-> Chen Yen Hsun - 2002761
-> Seet Min Yi - 2002088
+> Chen Yen Hsun - 2002761 <br>
+> Seet Min Yi - 2002088 <br>
 
 ## Table of Contents
 
