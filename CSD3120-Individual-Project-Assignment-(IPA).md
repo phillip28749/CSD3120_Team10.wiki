@@ -35,7 +35,10 @@ Target Device: **Oculus  Quest 2**.<br>
 
 Clone the project using git-clone.
 
-Install the required `Dependencies` using ```npm via npm install```
+Install the required `Dependencies` using 
+```cpp
+npm via npm install
+```
 
 Build the development environment using `npm run build`.
 
