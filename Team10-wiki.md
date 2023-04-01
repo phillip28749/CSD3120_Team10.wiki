@@ -14,8 +14,8 @@
 
 
 ## Background
-App Built using Node, BabylonJS, and webpack with TypeScript.
-Target Device: **Oculus  Quest 2**.
+App Built using Node, BabylonJS, and webpack with TypeScript.<br>
+Target Device: **Oculus  Quest 2**.<br>
 
 ## Dependencies
 
