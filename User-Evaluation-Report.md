@@ -29,3 +29,4 @@ Design: To improve design, we can consider conducting a design review with a sam
 ## Conclusion
 
 Through our user study, we have gained valuable insights into the strengths and weaknesses of our product or service, as well as opportunities for improvement. Overall, users found the product or service to be generally easy to use and navigate, with a visually appealing design and good performance. However, there were also areas for improvement, including specific usability issues, bugs or errors, and suggestions for additional functionality, customization options, and better feedback and communication.
+## User Experience Questionnaire responses
