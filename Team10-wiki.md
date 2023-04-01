@@ -1,7 +1,7 @@
 # CSD3120 Individual Project Assignment (IPA)
 
 ## Member:
-> <br> Ho Yi Guan - 2001595 <\br>
+> Ho Yi Guan - 2001595
 > Chen Yen Hsun - 2002761
 > Seet Min Yi - 2002088
 
